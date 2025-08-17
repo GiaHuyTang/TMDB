@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\lo1eyemaxlib\\movielogic\\movieutils\\movieutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|solutionrelative:lo1eyemaxlib\\movielogic\\movieutils\\movieutilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|d:\\bis\\semester_2\\comp_266_webapplication_2\\comp266_finalproject\\lo1eyemaxlib\\movieservice\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|solutionrelative:lo1eyemaxlib\\movieservice\\imageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\lo1eyemaxlib\\movielogic\\movieutils\\movietmdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89E59C47-AD00-4D48-907B-21152771DEAE}|LO1EyeMaxLib\\LO1EyeMaxLib.csproj|solutionrelative:lo1eyemaxlib\\movielogic\\movieutils\\movietmdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\lo1eyemaxcinemas\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|solutionrelative:lo1eyemaxcinemas\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\lo1eyemaxcinemas\\finalproject_ui\\comp266finalproject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|solutionrelative:lo1eyemaxcinemas\\finalproject_ui\\comp266finalproject.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\lo1eyemaxcinemas\\finalproject_ui\\comp266finalproject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97FDBBB4-6595-4BD4-902C-C6B73C44F283}|LO1EyeMaxCinemas\\LO1EyeMaxCinemas.csproj|solutionrelative:lo1eyemaxcinemas\\finalproject_ui\\comp266finalproject.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieTMDB.cs",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieTMDB.cs",
+              "RelativeDocumentMoniker": "LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieTMDB.cs",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieTMDB.cs",
+              "RelativeToolTip": "LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieTMDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T03:00:30.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\Site.Master",
+              "RelativeDocumentMoniker": "LO1EyeMaxCinemas\\Site.Master",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\Site.Master",
+              "RelativeToolTip": "LO1EyeMaxCinemas\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-28T03:26:36.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "COMP266FinalProject.aspx.cs",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx.cs",
+              "RelativeDocumentMoniker": "LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx.cs",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx.cs",
+              "RelativeToolTip": "LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T22:56:26.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ImageService.cs",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieService\\ImageService.cs",
+              "RelativeDocumentMoniker": "LO1EyeMaxLib\\MovieService\\ImageService.cs",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieService\\ImageService.cs",
+              "RelativeToolTip": "LO1EyeMaxLib\\MovieService\\ImageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T22:52:14.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MovieUtilities.cs",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieUtilities.cs",
+              "RelativeDocumentMoniker": "LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieUtilities.cs",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieUtilities.cs",
+              "RelativeToolTip": "LO1EyeMaxLib\\MovieLogic\\MovieUtils\\MovieUtilities.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T22:50:40.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "COMP266FinalProject.aspx",
+              "DocumentMoniker": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx",
+              "RelativeDocumentMoniker": "LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx",
+              "ToolTip": "D:\\BIS\\Semester_2\\COMP_266_WebApplication_2\\COMP266_FinalProject\\LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx",
+              "RelativeToolTip": "LO1EyeMaxCinemas\\FinalProject_UI\\COMP266FinalProject.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-04-26T22:44:10.417Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
